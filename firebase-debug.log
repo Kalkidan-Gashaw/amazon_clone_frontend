@@ -1,0 +1,90 @@
+[debug] [2025-09-28T16:25:42.902Z] ----------------------------------------------------------------------
+[debug] [2025-09-28T16:25:42.904Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\HP\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-09-28T16:25:42.904Z] CLI Version:   14.17.0
+[debug] [2025-09-28T16:25:42.904Z] Platform:      win32
+[debug] [2025-09-28T16:25:42.904Z] Node Version:  v22.12.0
+[debug] [2025-09-28T16:25:42.905Z] Time:          Sun Sep 28 2025 19:25:42 GMT+0300 (East Africa Time)
+[debug] [2025-09-28T16:25:42.905Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-09-28T16:25:43.057Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-28T16:25:43.058Z] > authorizing via signed-in user (gashawkalkidan700@gmail.com)
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\HP\Desktop\Evangadi\Amazon\amazon-2025\amazon-2025
+
+Before we get started, keep in mind:
+
+  * You are initializing within an existing Firebase project directory
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] but for now we'll just set up a default project.
+[info] 
+[debug] [2025-09-28T16:26:01.319Z] Using project from CLI flag: clone-7dc68
+[debug] [2025-09-28T16:26:01.321Z] Checked if tokens are valid: true, expires at: 1759079672564
+[debug] [2025-09-28T16:26:01.322Z] Checked if tokens are valid: true, expires at: 1759079672564
+[debug] [2025-09-28T16:26:01.324Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/clone-7dc68 [none]
+[debug] [2025-09-28T16:26:02.417Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/clone-7dc68 403
+[debug] [2025-09-28T16:26:02.418Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/clone-7dc68 {"error":{"code":403,"message":"The caller does not have permission","status":"PERMISSION_DENIED"}}
+[debug] [2025-09-28T16:26:02.418Z] Request to https://firebase.googleapis.com/v1beta1/projects/clone-7dc68 had HTTP Error: 403, The caller does not have permission
+[debug] [2025-09-28T16:26:03.825Z] FirebaseError: Request to https://firebase.googleapis.com/v1beta1/projects/clone-7dc68 had HTTP Error: 403, The caller does not have permission
+    at responseToError (C:\Users\HP\AppData\Roaming\npm\node_modules\firebase-tools\lib\responseToError.js:52:12)
+    at RetryOperation._fn (C:\Users\HP\AppData\Roaming\npm\node_modules\firebase-tools\lib\apiv2.js:312:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+[error] 
+[error] Error: Failed to get Firebase project clone-7dc68. Please make sure the project exists and your account has permission to access it.
+[debug] [2025-09-28T16:37:58.441Z] ----------------------------------------------------------------------
+[debug] [2025-09-28T16:37:58.444Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\HP\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-09-28T16:37:58.444Z] CLI Version:   14.17.0
+[debug] [2025-09-28T16:37:58.444Z] Platform:      win32
+[debug] [2025-09-28T16:37:58.444Z] Node Version:  v22.12.0
+[debug] [2025-09-28T16:37:58.444Z] Time:          Sun Sep 28 2025 19:37:58 GMT+0300 (East Africa Time)
+[debug] [2025-09-28T16:37:58.444Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-09-28T16:37:58.574Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-28T16:37:58.574Z] > authorizing via signed-in user (gashawkalkidan700@gmail.com)
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\HP\Desktop\Evangadi\Amazon\amazon-2025\amazon-2025
+
+Before we get started, keep in mind:
+
+  * You are initializing within an existing Firebase project directory
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] but for now we'll just set up a default project.
+[info] 
+[debug] [2025-09-28T16:38:06.337Z] Using project from CLI flag: clone-7dc68
+[debug] [2025-09-28T16:38:06.339Z] Checked if tokens are valid: true, expires at: 1759079672564
+[debug] [2025-09-28T16:38:06.339Z] Checked if tokens are valid: true, expires at: 1759079672564
+[debug] [2025-09-28T16:38:06.342Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/clone-7dc68 [none]
+[debug] [2025-09-28T16:38:07.514Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/clone-7dc68 403
+[debug] [2025-09-28T16:38:07.514Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/clone-7dc68 {"error":{"code":403,"message":"The caller does not have permission","status":"PERMISSION_DENIED"}}
+[debug] [2025-09-28T16:38:07.515Z] Request to https://firebase.googleapis.com/v1beta1/projects/clone-7dc68 had HTTP Error: 403, The caller does not have permission
+[debug] [2025-09-28T16:38:10.268Z] FirebaseError: Request to https://firebase.googleapis.com/v1beta1/projects/clone-7dc68 had HTTP Error: 403, The caller does not have permission
+    at responseToError (C:\Users\HP\AppData\Roaming\npm\node_modules\firebase-tools\lib\responseToError.js:52:12)
+    at RetryOperation._fn (C:\Users\HP\AppData\Roaming\npm\node_modules\firebase-tools\lib\apiv2.js:312:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+[error] 
+[error] Error: Failed to get Firebase project clone-7dc68. Please make sure the project exists and your account has permission to access it.
